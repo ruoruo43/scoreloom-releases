@@ -1,2 +1,5 @@
 * text=auto eol=lf
 licenses/* -text
+# These licenses retain the original upstream formatting.
+licenses/pipa-cc-by-4.0.md -whitespace
+licenses/tonal.md -whitespace
