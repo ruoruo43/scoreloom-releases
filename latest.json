@@ -1,0 +1,15 @@
+{
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "v0.5.0",
+  "body": "新增浅色音乐界面、12 张可选封面、跟拍测速、北箫实录与本机单音导入。改进复杂印刷谱节奏、钢琴弱音和踏板提示。",
+  "assets": [
+    {
+      "name": "Scoreloom-0.5.0.apk",
+      "state": "uploaded",
+      "size": 32830728,
+      "digest": "sha256:1973cc569eafb601a23bb150f2d5f712e434319d40d8c8c9f47ad50c0a8bdc2c",
+      "browser_download_url": "https://github.com/ruoruo43/scoreloom-releases/releases/download/v0.5.0/Scoreloom-0.5.0.apk"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+*
+!.gitignore
+!.gitattributes
+!README.md
+!latest.json
+!CREDITS.md
+!PRIVACY.md
+!licenses/
+!licenses/basic-pitch-LICENSE
+!licenses/basic-pitch-NOTICE
+!licenses/lucide.md
