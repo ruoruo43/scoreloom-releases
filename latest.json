@@ -1,15 +1,15 @@
 {
   "draft": false,
   "prerelease": false,
-  "tag_name": "v0.6.0",
-  "body": "新增边弹边提示的实时陪练、直接拍照、录音结束后自动识别和 8 项练习工具。改进单谱表、6/8 拍、开头休止和钢琴弱音复核，增加琵琶与唢呐实录。配置 AI 后点对应功能即发送，图片请求失败时可转本机识别。",
+  "tag_name": "v0.7.0",
+  "body": "实时陪练改为逐键检测，增加连奏找回位置、和弦缺音提示和可选 USB MIDI 按键与踏板输入。改进旧印刷谱、简谱和 AI 图片请求。我的采样支持直接录制扬琴等乐器单音。",
   "assets": [
     {
-      "name": "Scoreloom-0.6.0.apk",
+      "name": "Scoreloom-0.7.0.apk",
       "state": "uploaded",
-      "size": 37683755,
-      "digest": "sha256:f81827221fce97d71ca5603e7d6057e2dec49a9d61ef6bf40f6fff7b47b5244a",
-      "browser_download_url": "https://github.com/ruoruo43/scoreloom-releases/releases/download/v0.6.0/Scoreloom-0.6.0.apk"
+      "size": 37732907,
+      "digest": "sha256:ae058de3212534e3a4ef23ada207ae03d708797f3fc08377da456262456f91e2",
+      "browser_download_url": "https://github.com/ruoruo43/scoreloom-releases/releases/download/v0.7.0/Scoreloom-0.7.0.apk"
     }
   ]
 }
