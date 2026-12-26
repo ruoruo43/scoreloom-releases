@@ -1,15 +1,15 @@
 {
   "draft": false,
   "prerelease": false,
-  "tag_name": "v0.7.0",
-  "body": "实时陪练改为逐键检测，增加连奏找回位置、和弦缺音提示和可选 USB MIDI 按键与踏板输入。改进旧印刷谱、简谱和 AI 图片请求。我的采样支持直接录制扬琴等乐器单音。",
+  "tag_name": "v0.8.0",
+  "body": "轻点简谱或五线谱上的音符即可从那里播放，长按校对。实时陪练可点谱定位、查看未听齐的音，改进钢琴连击、弱声部和密集和弦跟随。整页简谱支持首调、拍号和待核小节标记。",
   "assets": [
     {
-      "name": "Scoreloom-0.7.0.apk",
+      "name": "Scoreloom-0.8.0.apk",
       "state": "uploaded",
-      "size": 37732907,
-      "digest": "sha256:ae058de3212534e3a4ef23ada207ae03d708797f3fc08377da456262456f91e2",
-      "browser_download_url": "https://github.com/ruoruo43/scoreloom-releases/releases/download/v0.7.0/Scoreloom-0.7.0.apk"
+      "size": 37769771,
+      "digest": "sha256:7c6593abff5f5e09763e413adecf509600a74ebf45add33b91fe94ca470b3dd0",
+      "browser_download_url": "https://github.com/ruoruo43/scoreloom-releases/releases/download/v0.8.0/Scoreloom-0.8.0.apk"
     }
   ]
 }
