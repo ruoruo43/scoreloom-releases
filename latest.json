@@ -1,15 +1,15 @@
 {
   "draft": false,
   "prerelease": false,
-  "tag_name": "v0.8.0",
-  "body": "轻点简谱或五线谱上的音符即可从那里播放，长按校对。实时陪练可点谱定位、查看未听齐的音，改进钢琴连击、弱声部和密集和弦跟随。整页简谱支持首调、拍号和待核小节标记。",
+  "tag_name": "v0.9.0",
+  "body": "改进钢琴五六音和弦、弱声部与踏板余响识别，连奏时更容易在快速琶音或长音后找回位置。录音转谱会复核和弦起点。简谱支持双栏与更多印刷版式。保留轻点音符播放、长按校对。",
   "assets": [
     {
-      "name": "Scoreloom-0.8.0.apk",
+      "name": "Scoreloom-0.9.0.apk",
       "state": "uploaded",
-      "size": 37769771,
-      "digest": "sha256:7c6593abff5f5e09763e413adecf509600a74ebf45add33b91fe94ca470b3dd0",
-      "browser_download_url": "https://github.com/ruoruo43/scoreloom-releases/releases/download/v0.8.0/Scoreloom-0.8.0.apk"
+      "size": 37798443,
+      "digest": "sha256:6a1a391e8651f730cbb8345e3c8f8ac3248472f6c746d1850f53d59485fda576",
+      "browser_download_url": "https://github.com/ruoruo43/scoreloom-releases/releases/download/v0.9.0/Scoreloom-0.9.0.apk"
     }
   ]
 }
