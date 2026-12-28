@@ -1,15 +1,15 @@
 {
   "draft": false,
   "prerelease": false,
-  "tag_name": "v0.10.0",
-  "body": "加强钢琴六音和弦、弱声部与快速重复击键的识别，减少同一击键重复计分。录音转谱可校准稳定的整体音高偏差。手写简谱改进低音点、附点、连写数字和末行读取，删音后保留待核小节。轻点音符即可起播。",
+  "tag_name": "v0.11.0",
+  "body": "钢琴陪练加强六音和弦、弱声部与快速连奏识别，点谱换段时重新判断起音。可查看待复练的和弦。手写简谱改进整页拍号、小节线、连写数字和低音点识别。图片和 PDF 都可在本机读取。",
   "assets": [
     {
-      "name": "Scoreloom-0.10.0.apk",
+      "name": "Scoreloom-0.11.0.apk",
       "state": "uploaded",
-      "size": 37818923,
-      "digest": "sha256:81344c6032edfe39e159464e5567ad520869c9e84995c6a365e7746b7d17f670",
-      "browser_download_url": "https://github.com/ruoruo43/scoreloom-releases/releases/download/v0.10.0/Scoreloom-0.10.0.apk"
+      "size": 37855787,
+      "digest": "sha256:f5ec3fffcfbbb1f4346e141c8abcd5692ade9309798942188d35ef2406f54ac8",
+      "browser_download_url": "https://github.com/ruoruo43/scoreloom-releases/releases/download/v0.11.0/Scoreloom-0.11.0.apk"
     }
   ]
 }
