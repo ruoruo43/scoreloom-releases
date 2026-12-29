@@ -1,15 +1,15 @@
 {
   "draft": false,
   "prerelease": false,
-  "tag_name": "v0.11.0",
-  "body": "钢琴陪练加强六音和弦、弱声部与快速连奏识别，点谱换段时重新判断起音。可查看待复练的和弦。手写简谱改进整页拍号、小节线、连写数字和低音点识别。图片和 PDF 都可在本机读取。",
+  "tag_name": "v0.15.0",
+  "body": "钢琴陪练改进六音和弦、快速连奏和弱音识别。开头漏听时，连奏模式会尝试找回位置，未确认的和弦可单独复练。新增麦克风 A4 定音、常练片段、手写简谱补录、MXL 导入导出和演奏时序 MIDI。",
   "assets": [
     {
-      "name": "Scoreloom-0.11.0.apk",
+      "name": "Scoreloom-0.15.0.apk",
       "state": "uploaded",
-      "size": 37855787,
-      "digest": "sha256:f5ec3fffcfbbb1f4346e141c8abcd5692ade9309798942188d35ef2406f54ac8",
-      "browser_download_url": "https://github.com/ruoruo43/scoreloom-releases/releases/download/v0.11.0/Scoreloom-0.11.0.apk"
+      "size": 37913131,
+      "digest": "sha256:f16fe768e9295fdf12edeafb95146b8a7ba4b106f1eb5f793b219afdba71d609",
+      "browser_download_url": "https://github.com/ruoruo43/scoreloom-releases/releases/download/v0.15.0/Scoreloom-0.15.0.apk"
     }
   ]
 }
